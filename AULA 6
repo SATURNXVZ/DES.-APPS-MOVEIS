@@ -1,0 +1,27 @@
+import kotlin.random.Random
+
+fun main() {
+    //Tudo igual, unica coisa q usa VAL na declaraçao
+    println()
+    
+    //val i = Random.nextInt(0, 100)
+    val i = 0
+    println("tomou noku $i vezes")
+    
+    val numero = 10
+    val ehpar = numero % 2 == 0
+    
+    var vaitomanocu = 10
+    
+   
+ 
+    for(i in 1..1000){
+        println(i)
+    }
+    
+    
+    
+    
+    
+ 
+}
